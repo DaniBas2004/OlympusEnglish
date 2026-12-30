@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Olympus Agency | Tu cumbre en inglés</title>
+<meta name="claude:search" content="Landing page universitaria de Olympus Agency con misión, visión y quiénes somos. Incluye acceso de demostración, un test de inglés de 15 preguntas para mayores de 40 años y un consentimiento opcional de video.">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f5f7fa;--card:#fff;--ink:#14263f;--sea:#1d4e89;--gold:#e0a526;--line:#c9d3e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1b2d;--card:#172740;--ink:#eef2f8;--sea:#8dbbf0;--line:#35496a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1b2d;--card:#172740;--ink:#eef2f8;--sea:#8dbbf0;--line:#35496a}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}*,*:before,*:after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.12rem/1.6 'Source Sans 3',sans-serif}
+h1,h2,h3{font-family:Marcellus,serif;font-weight:400;line-height:1.15}h1{font-size:clamp(2.4rem,7vw,4.5rem);margin:0 0 1rem}h2{font-size:2rem;color:var(--sea)}
+nav,section,header,footer{padding:1.2rem max(1.2rem,calc((100% - 760px)/2))}
+nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}nav b{font:1.3rem Marcellus,serif;margin-right:auto}a{color:var(--sea)}
+header{padding-top:3rem;padding-bottom:0}
+.monte{height:150px;margin-top:2rem;background:var(--sea);clip-path:polygon(0 100%,18% 62%,28% 74%,52% 8%,58% 20%,64% 12%,80% 60%,88% 50%,100% 100%);border-bottom:8px solid var(--gold)}
+section{border-top:1px solid var(--line)}
+label{display:block;margin:.8rem 0}
+input:not([type=checkbox]):not([type=radio]){display:block;width:100%;padding:.7rem;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:4px}
+button,.btn{display:inline-block;background:var(--gold);color:#14263f;border:0;border-radius:4px;padding:.75rem 1.4rem;font:700 1rem 'Source Sans 3',sans-serif;cursor:pointer;text-decoration:none}
+input:disabled{opacity:.5}
+fieldset{border:1px solid var(--line);background:var(--card);margin:0 0 1rem;border-radius:4px}fieldset label{margin:.3rem 0}
+.aviso{border-left:4px solid var(--gold);padding-left:1rem}
+video{max-width:100%;margin-top:1rem}[hidden]{display:none}footer{font-size:.95rem;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<nav><b>Olympus Agency</b><a href="#nosotros">Nosotros</a><a href="#acceso">Test</a><a href="#datos">Datos</a></nav>
+<header>
+<h1>Nunca es tarde para llegar a la cima del inglés</h1>
+<p>Un test corto y amable para personas mayores de 40 años. Descubra su nivel en 15 preguntas.</p>
+<a class="btn" href="#acceso">Comenzar el test</a>
+<div class="monte" aria-hidden="true"></div>
+</header>
+<section id="nosotros">
+<h2>Quiénes somos</h2>
+<p>Olympus Agency es un proyecto universitario que acompaña a adultos que quieren aprender o retomar el inglés, sin afán y sin pena.</p>
+<h3>Misión</h3>
+<p>Ayudar a las personas mayores de 40 años a conocer su nivel de inglés con herramientas sencillas, claras y respetuosas.</p>
+<h3>Visión</h3>
+<p>Ser en 2030 un referente en el aprendizaje de inglés para adultos en Colombia, demostrando que la experiencia también es una ventaja.</p>
+</section>
+<section id="acceso">
+<h2>Acceso al test</h2>
+<p class="aviso">Versión de demostración: su nombre y cédula no se envían ni se guardan. Use una cédula inventada.</p>
+<form id="login">
+<label>Nombre completo<input id="nombre" required pattern=".*\S+\s+\S+.*" title="Escriba nombre y apellido" autocomplete="off"></label>
+<label>Cédula<input required inputmode="numeric" pattern="\d{6,10}" title="Entre 6 y 10 números" autocomplete="off"></label>
+<label>Edad<input type="number" required min="40" max="110"></label>
+<button>Ingresar</button>
+</form>
+<form id="quiz" hidden>
+<h3 id="saludo"></h3>
+<div id="preguntas"></div>
+<button>Ver mi nivel</button>
+</form>
+<div id="resultado" role="status"></div>
+</section>
+<section id="datos">
+<h2>Análisis de datos: video privado</h2>
+<p>Este paso es voluntario y no afecta el resultado del test.</p>
+<h3>Términos y consentimiento</h3>
+<ul>
+<li>Responsable: equipo del proyecto universitario Olympus Agency.</li>
+<li>Finalidad: mostrar cómo se pediría un video para un análisis académico.</li>
+<li>Un video de su rostro o voz puede ser un dato sensible y usted no está obligado a entregarlo (Ley 1581 de 2012).</li>
+<li>En esta demostración el video solo se reproduce en su dispositivo. No se sube ni se guarda.</li>
+<li>Puede quitarlo cuando quiera o cerrar la página.</li>
+</ul>
+<label><input type="checkbox" id="acepto"> He leído y acepto los términos y condiciones</label>
+<label>Seleccione su video<input type="file" id="archivo" accept="video/*" disabled></label>
+<video id="vista" controls playsinline hidden></video>
+<p><button type="button" id="quitar" hidden>Quitar video</button></p>
+</section>
+<footer>© 2026 Olympus Agency. Todos los derechos reservados. Proyecto universitario.</footer>
+<script>
+// La primera opción es la correcta; se mezclan al mostrar
+const P=[
+['What is the capital of England?','London','Paris','Dublin'],
+['How do you say “gracias”?','Thank you','Please','Sorry'],
+['She ___ a teacher.','is','are','am'],
+['Which one is a color?','Green','Table','Seven'],
+['What day comes after Monday?','Tuesday','Thursday','Sunday'],
+['The opposite of “big” is…','small','tall','long'],
+['I ___ coffee every morning.','drink','drinks','drinking'],
+['Where do you buy medicine?','At a pharmacy','At a library','At a bank'],
+['Yesterday we ___ to the park.','went','go','going'],
+['Where is the Statue of Liberty?','In the United States','In Canada','In Australia'],
+['“How old are you?” asks about your…','age','health','address'],
+['There are ___ apples in the basket.','some','any','much'],
+['My brother’s daughter is my…','niece','nephew','cousin'],
+['I have lived here ___ 2010.','since','for','from'],
+['If it rains, I ___ at home.','will stay','stayed','staying']];
+const $=id=>document.getElementById(id);
+P.forEach(([q,...o],i)=>{
+ const f=document.createElement('fieldset');f.innerHTML=`<legend>${i+1}. ${q}</legend>`;
+ o.map((t,j)=>[t,j]).sort(()=>Math.random()-.5).forEach(([t,j])=>f.insertAdjacentHTML('beforeend',`<label><input type="radio" name="p${i}" value="${j}" required> ${t}</label>`));
+ $('preguntas').append(f);
+});
+$('login').onsubmit=e=>{e.preventDefault();$('saludo').textContent='Bienvenido(a), '+$('nombre').value;$('login').reset();$('login').hidden=true;$('quiz').hidden=false};
+$('quiz').onsubmit=e=>{e.preventDefault();
+ const n=[...new FormData(e.target).values()].filter(v=>v==='0').length;
+ const nivel=n<=5?'Inicial (campamento base)':n<=10?'Básico (media montaña)':'Intermedio (cerca de la cima)';
+ $('resultado').innerHTML=`<h3>Acertó ${n} de 15</h3><p>Nivel orientativo: ${nivel}. No es una certificación oficial.</p><button type="button" id="otra">Repetir el test</button>`;
+ $('quiz').hidden=true;$('resultado').scrollIntoView();
+ $('otra').onclick=()=>{$('quiz').reset();$('resultado').innerHTML='';$('quiz').hidden=false};
+};
+let url;
+function limpiar(){if(url)URL.revokeObjectURL(url);url=null;$('archivo').value='';$('vista').removeAttribute('src');$('vista').load();$('vista').hidden=$('quitar').hidden=true}
+$('acepto').onchange=e=>{$('archivo').disabled=!e.target.checked;if(!e.target.checked)limpiar()};
+$('archivo').onchange=e=>{const f=e.target.files[0];if(!f)return;if(url)URL.revokeObjectURL(url);url=URL.createObjectURL(f);$('vista').src=url;$('vista').hidden=$('quitar').hidden=false};
+$('quitar').onclick=limpiar;
+</script>
+</body>
+</html>
